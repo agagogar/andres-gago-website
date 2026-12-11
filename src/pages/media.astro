@@ -33,6 +33,9 @@ const publications = (await getCollection("other-publications")).sort(
                   {interview.startTime ? (
                     <span class="entry-status"> (Interview starts at {interview.startTime})</span>
                   ) : null}
+                  {interview.programDate ? (
+                    <span class="entry-status"> (Programme: {interview.programDate})</span>
+                  ) : null}
                 </li>
               </ul>
             </li>

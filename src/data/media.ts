@@ -4,6 +4,7 @@ type Interview = {
   url: string;
   linkLabel: string;
   startTime?: string;
+  programDate?: string;
 };
 
 export const interviews: Interview[] = [
@@ -19,5 +20,12 @@ export const interviews: Interview[] = [
     outlet: "Radio Nacional",
     url: "https://www.radionacional.com.ar/estafas-piramidales-como-prevenirlas-y-evitar-caer-en-la-trampa/",
     linkLabel: "Listen to interview"
+  },
+  {
+    program: "Espejo Público",
+    outlet: "Antena 3",
+    url: "https://www.atresplayer.com/antena3/programas/espejo-publico/noviembre-2023/?utm_source=chatgpt.com",
+    linkLabel: "Watch interview",
+    programDate: "21 November 2023"
   }
 ];
