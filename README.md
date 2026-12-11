@@ -10,9 +10,10 @@ Repository: [agagogar/andres-gago-website](https://github.com/agagogar/andres-ga
 - `src/components/`: visual building blocks shared by pages.
 - `src/layouts/`: page shell and shared metadata.
 - `src/data/profile.ts`: profile, contact, social, and CV data.
+- `src/data/media.ts`: interview programs, outlets, links, and starting times.
 - `src/content/research/`: academic research entries; their frontmatter controls where they appear.
 - `src/content/teaching/`: teaching and supervising entries.
-- `src/content/other-publications/`: non-academic publications.
+- `src/content/other-publications/`: articles shown on the Media page.
 - `public/andres-gago-cv.pdf`: downloadable CV file.
 
 ## Commands

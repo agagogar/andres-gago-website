@@ -1,0 +1,73 @@
+---
+import { getCollection } from "astro:content";
+import AuthorLinks from "../components/AuthorLinks.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PageHeader from "../components/PageHeader.astro";
+import { interviews } from "../data/media";
+
+const publications = (await getCollection("other-publications")).sort(
+  (a, b) => a.data.order - b.data.order
+);
+---
+
+<BaseLayout
+  title="Media"
+  description="Interviews and articles by Andrés Gago."
+>
+  <PageHeader title="Media" />
+
+  <section class="section" aria-labelledby="interviews">
+    <div class="container">
+      <h2 id="interviews">Interviews</h2>
+      <ol class="entry-list">
+        {
+          interviews.map((interview) => (
+            <li class="entry">
+              <h3>{interview.program}</h3>
+              <p class="entry-meta">{interview.outlet}</p>
+              {interview.startTime ? (
+                <p class="entry-status">Interview starts at {interview.startTime}.</p>
+              ) : null}
+              <ul class="inline-links">
+                <li>
+                  <a href={interview.url} rel="noreferrer" target="_blank">
+                    {interview.linkLabel}
+                  </a>
+                </li>
+              </ul>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="articles">
+    <div class="container">
+      <h2 id="articles">Articles</h2>
+      <ol class="entry-list">
+        {
+          publications.map((item) => (
+            <li class="entry">
+              <div class="entry-title-row">
+                <h3>{item.data.title}</h3>
+                <span class="entry-date">{item.data.dateLabel}</span>
+              </div>
+              <AuthorLinks authors={item.data.authors} />
+              <p class="entry-meta">{item.data.outlet}</p>
+              {item.data.links.length > 0 ? (
+                <ul class="inline-links">
+                  {item.data.links.map((link) => (
+                    <li>
+                      <a href={link.url} rel="noreferrer" target="_blank">{link.label}</a>
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
+</BaseLayout>
