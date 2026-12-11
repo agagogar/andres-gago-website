@@ -4,7 +4,7 @@ export const profile = {
   affiliation: "Universidad Torcuato Di Tella Business School",
   affiliationUrl: "https://www.utdt.edu/ver_contenido.php?id_contenido=1808&id_item_menu=3786",
   email: "agago@utdt.edu",
-  office: "Av. P. Figueroa Alcorta 7350, Of. 412",
+  office: "Av. P. Figueroa Alcorta 7350, Of. 417",
   city: "C1428BCW, CABA, Argentina",
   cvPath: "/andres-gago-cv.pdf",
   images: {
