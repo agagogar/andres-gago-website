@@ -25,14 +25,14 @@ const publications = (await getCollection("other-publications")).sort(
             <li class="entry">
               <h3>{interview.program}</h3>
               <p class="entry-meta">{interview.outlet}</p>
-              {interview.startTime ? (
-                <p class="entry-status">Interview starts at {interview.startTime}.</p>
-              ) : null}
               <ul class="inline-links">
                 <li>
                   <a href={interview.url} rel="noreferrer" target="_blank">
                     {interview.linkLabel}
                   </a>
+                  {interview.startTime ? (
+                    <span class="entry-status"> (Interview starts at {interview.startTime})</span>
+                  ) : null}
                 </li>
               </ul>
             </li>
