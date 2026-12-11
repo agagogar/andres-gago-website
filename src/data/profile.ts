@@ -45,18 +45,17 @@ export const profile = {
     ],
     [
       { text: "I did my PhD at " },
-      { text: "CEMFI", url: "https://www.cemfi.es/" },
+      { text: "CEMFI" },
       { text: ", and I am an affiliated researcher at the " },
       {
-        text: "Joint Initiative for Latin American Experimental Economics (JILAEE)",
-        url: "https://www.jilaee.org/"
+        text: "Joint Initiative for Latin American Experimental Economics (JILAEE)"
       },
       { text: ". I organize " },
       { text: "WBEE-BA", url: "https://www.jilaee.org/wbee-ba" },
       { text: " with " },
-      { text: "Julio J. Elías", url: "https://sites.google.com/view/juliojelias" },
+      { text: "Julio J. Elías" },
       { text: " and " },
-      { text: "John A. List", url: "https://voices.uchicago.edu/jlist/" },
+      { text: "John A. List" },
       { text: "." }
     ]
   ],
