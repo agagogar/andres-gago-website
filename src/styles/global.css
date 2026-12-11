@@ -125,6 +125,7 @@ a:hover {
 .home-intro .lead {
   margin-top: 26px;
   color: var(--color-text);
+  font-size: inherit;
 }
 
 .home-intro__portrait {

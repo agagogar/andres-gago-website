@@ -20,7 +20,6 @@ const publications = research
     <div class="container home-intro__grid">
       <div class="home-intro__copy">
         <h1>{profile.name}</h1>
-        <p class="eyebrow">{profile.title} · {profile.affiliation}</p>
         {
           profile.bioParagraphs.map((paragraph, index) => (
             <LinkedText parts={paragraph} class={index === 0 ? "lead" : undefined} />
