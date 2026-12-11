@@ -1,5 +1,5 @@
 ---
-title: "Reciprocity and Uncertainty: When Do People Forgive?"
+title: "Reciprocity And Uncertainty: When Do People Forgive?"
 category: "publications"
 authors: []
 venue: "Journal of Economic Psychology, 84, 102362"

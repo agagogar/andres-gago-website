@@ -1,5 +1,5 @@
 ---
-title: "Confrontation Costs in Negotiations: Bargaining Under the Veil of a Screen"
+title: "Confrontation Costs In Negotiations: Bargaining Under The Veil Of A Screen"
 category: "publications"
 authors: []
 status: "Forthcoming in the Journal of the European Economic Association."

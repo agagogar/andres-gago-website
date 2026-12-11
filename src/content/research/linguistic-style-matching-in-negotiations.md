@@ -1,5 +1,5 @@
 ---
-title: "Linguistic style matching in negotiations"
+title: "Linguistic Style Matching In Negotiations"
 category: "work-in-progress"
 authors:
   - name: "Ramiro Gálvez"

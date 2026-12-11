@@ -1,5 +1,5 @@
 ---
-title: "LLMs outperform outsourced human coders in complex textual analysis"
+title: "LLMs Outperform Outsourced Human Coders On Complex Textual Analysis"
 category: "publications"
 authors:
   - name: "Vicente J. Bermejo"
@@ -8,8 +8,7 @@ authors:
     url: "https://sites.google.com/view/ramirohgalvez"
   - name: "Nicolás Harari"
     url: "https://ndharari.github.io/"
-venue: "Scientific Reports, 15(1)"
-dateLabel: "November 2025"
+venue: "Scientific Reports, 15, 40122 (2025)"
 links:
   - label: "Journal"
     url: "https://www.nature.com/articles/s41598-025-23798-y"

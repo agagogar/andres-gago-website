@@ -1,5 +1,5 @@
 ---
-title: "Blaming Your Predecessor: Government Turnover and External Financial Assistance"
+title: "Blaming Your Predecessor: Government Turnover And External Financial Assistance"
 category: "publications"
 authors:
   - name: "Jose M. Abad"

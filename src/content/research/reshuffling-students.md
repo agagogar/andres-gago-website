@@ -1,5 +1,5 @@
 ---
-title: "Reshuffling Students to Fight Discrimination and Foster Pro-Social Behavior: A Field Experiment"
+title: "Reshuffling Students To Fight Discrimination And Foster Pro-Social Behavior: A Field Experiment"
 category: "other-research-work"
 authors:
   - name: "Marina Bosque"

@@ -1,5 +1,5 @@
 ---
-title: "Leveling the Playing Field? AI and Gender Differences in Competition"
+title: "Leveling The Playing Field? AI And Gender Differences In Competition"
 category: "work-in-progress"
 authors:
   - name: "Santiago García-Couto"

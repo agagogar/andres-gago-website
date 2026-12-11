@@ -1,5 +1,5 @@
 ---
-title: "The Effect of Data Access on Pre-Analysis Plans: Evidence from a many-analyst study on the daughters hypothesis"
+title: "The Effect Of Data Access On Pre-Analysis Plans: Evidence From A Many-Analyst Study On The Daughters Hypothesis"
 category: "work-in-progress"
 authors:
   - name: "David Albrecht"

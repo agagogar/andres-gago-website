@@ -1,5 +1,5 @@
 ---
-title: "The Role of Task-Related Preferences in Vocational Choices"
+title: "The Role Of Task-Related Preferences In Vocational Choices"
 category: "work-in-progress"
 authors:
   - name: "Santiago García-Couto"
