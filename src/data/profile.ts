@@ -28,7 +28,7 @@ export const profile = {
   ],
   bio: [
     "I am an Assistant Professor at Universidad Torcuato Di Tella Business School.",
-    "My research interests lie in behavioral economics, political economy, and applied micro.",
+    "My research spans behavioral economics, with a focus on bargaining and social preferences, and applied microeconomics, with a focus on political economy.",
     "I did my PhD at CEMFI, and I am an affiliated researcher at the Joint Initiative for Latin American Experimental Economics (JILAEE). I organize WBEE-BA with Julio J. Elías and John A. List."
   ],
   bioParagraphs: [
@@ -41,7 +41,7 @@ export const profile = {
       { text: "." }
     ],
     [
-      { text: "My research interests lie in behavioral economics, political economy, and applied micro." }
+      { text: "My research spans behavioral economics, with a focus on bargaining and social preferences, and applied microeconomics, with a focus on political economy." }
     ],
     [
       { text: "I did my PhD at " },
