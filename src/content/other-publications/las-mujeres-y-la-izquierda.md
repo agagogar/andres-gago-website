@@ -1,7 +1,7 @@
 ---
 title: "Las mujeres y la izquierda: ¿una relación recíproca?"
 authors:
-  - "F. Carozzi"
+  - "Felipe Carozzi"
 outlet: "Nada Es Gratis"
 dateLabel: "14-02-2024"
 links:

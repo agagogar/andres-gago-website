@@ -1,7 +1,7 @@
 ---
 title: "What explains the gender ideology gap?"
 authors:
-  - "F. Carozzi"
+  - "Felipe Carozzi"
 outlet: "LSE European Politics and Policy blog"
 dateLabel: "11-04-2024"
 links:

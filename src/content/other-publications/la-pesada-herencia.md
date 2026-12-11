@@ -1,9 +1,9 @@
 ---
 title: "La Pesada Herencia: Cambios de Gobierno y Asistencia Financiera"
 authors:
-  - "J. M. Abad"
-  - "F. Carozzi"
-  - "V. Bermejo"
+  - "José María Abad"
+  - "Vicente J. Bermejo"
+  - "Felipe Carozzi"
 outlet: "Nada Es Gratis"
 dateLabel: "02-10-2023"
 links:
